@@ -14,7 +14,7 @@ I am currently a Postgraduate Student in Public Management at the Federal Univer
 * Health Economics
 * Regional and Urban Economics
 * Spatial Econometrics
-* Public Policy M&A
+* Public Policy Monitoring and Evaluation (ou M&E)
 
 <!--
 ### Bem-vindo à minha página inicial!
